@@ -25,29 +25,8 @@ Neat files installed to neat/
 @import "base/base";      // bitters
 ```
 
-- Create a new **`styles.scss`** file in root of the **`_`** folder with the following markup (also from the [Gist](https://gist.github.com/Surfing-Chef/d829975e9411e6c121ce30ddab7e30d2)):
+- Append the following **SCSS** to the **styles.scss** file in root of the **sass** folder - or copy and paste from [here](https://gist.github.com/Surfing-Chef/d829975e9411e6c121ce30ddab7e30d2), replacing the the entire content:
 ```css
-/*!
-Theme Name: Bourbon Boilerplate
-Theme URI: https://github.com/Surfing-Chef/underscores-boilerplate/tree/Surfing-Chef-4.0
-Author: Surfing Chef
-Author URI: http://surfing-chef@surfing-chef.com
-Description: A WordPress theme built using Sass, Bourbon, Bitters, Neat and Refills
-Version: 1.0.0
-License: GNU General Public License v2 or later
-License URI: http://www.gnu.org/licenses/gpl-2.0.html
-Text Domain: bourbonboilerplate
-Tags:Wordpress, Sass, Bourbon, Bitters, Neat, Refills
-This theme, like WordPress, is licensed under the GPL.
-Use it to make something cool, have fun, and share what you've learned with others.
-
-Underscores Boilerplate is based on Underscores http://underscores.me/, (C) 2012-2016 Automattic, Inc.
-Underscores is distributed under the terms of the GNU GPL v2 or later.
-
-Normalizing styles have been helped along thanks to the fine work of
-Nicolas Gallagher and Jonathan Neal http://necolas.github.com/normalize.css/
-*/
-
 /*--------------------------------------------------------------
 >>> TABLE OF CONTENTS:
 ----------------------------------------------------------------
@@ -94,13 +73,3 @@ Nicolas Gallagher and Jonathan Neal http://necolas.github.com/normalize.css/
 @import "3-layouts/dir-layouts";
 
 ```
-
-- Finally, navigate terminal to project root and run sass to watch and compile:
-```console
-project\root\directory>sass --watch sass/style.scss:style.css --style nested
-```
-- Using the [`--style nested`](http://www.sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style) command creates a stylesheet whose structure is easy to interpret.  Or we can compress the CSS output:
-```console
->different command to watch and compress
-```
-- Compressing just before deploying to a live environment can be useful to trace **CSS** issues, especially larger projects.
