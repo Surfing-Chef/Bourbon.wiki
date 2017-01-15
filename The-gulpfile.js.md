@@ -6,16 +6,14 @@
 |---|---|  
 | ***gulp-plumber*** | prevent pipes from breaking caused by errors from gulp plugins |
 | ***gulp-uglify*** | minify js files |
-| ***gulp-rename***|ename js files|
-| ***gulp-compass***|add Compass and Sass support|
+| ***gulp-rename***|rename js files|
 | ***gulp-autoprefixer***|prefix CSS|
 | ***del***|delete files and folders using globs|
 | ***gulp-browser-sync***|add live ***CSS reload and browser syncing|
-| ***gulp-connect-php***|opens up a PHP server running on localhost|
   
 - Navigate to the project folder root and enter the following command:
 ```console
->npm install gulp-plumber gulp-uglify gulp-rename gulp-compass gulp-autoprefixer del gulp-browser-sync gulp-connect-php --save-dev
+>npm install gulp-plumber gulp-uglify gulp-rename gulp-autoprefixer del browser-sync --save-dev
 ``` 
 This installs the plugins to the project file and includes them in the package.json.  
 
