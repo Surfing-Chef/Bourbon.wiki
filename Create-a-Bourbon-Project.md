@@ -22,6 +22,7 @@ Neat files installed to neat/
 ```css
 @import "bourbon/bourbon";
 @import "neat/neat";
+@import "normalize";
 @import "base/base";      // bitters
 ```
 
@@ -30,13 +31,7 @@ Neat files installed to neat/
 /*--------------------------------------------------------------
 >>> TABLE OF CONTENTS:
 ----------------------------------------------------------------
-# Normalize
 # Plugins
-
-/*--------------------------------------------------------------
-# Normalize
---------------------------------------------------------------*/
-@import "normalize";
 
 /*--------------------------------------------------------------
 # Plugins
@@ -44,9 +39,9 @@ Neat files installed to neat/
 @import "0-plugins/dir-plugins";
 
 ```
-- Add a *'directory scss'* file to each of the folders in the **`_`** folder. File structure looks like this:
+- Add a *'directory scss'* file to each of the folders in the **`app`** folder. File structure looks like this:
 ```console
->_
+>app
   >0-plugins
       >0-plugins
       >1-base
@@ -59,7 +54,6 @@ Neat files installed to neat/
       _dir-modules.scss
   >3-layouts
       _dir-layouts.scss
-  _normalize.scss
   style.scss
 ```
 - And add imports to the style.scss:
