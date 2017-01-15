@@ -17,7 +17,6 @@ Neat files installed to neat/
 >
 ```
 
-
 - Create a new file in the **0-plugins** directory called **_dir-plugins.scss** and import the installed plugins:
 ```css
 @import "bourbon/bourbon";
@@ -26,21 +25,6 @@ Neat files installed to neat/
 @import "base/base";      // bitters
 ```
 
-- Append the following **SCSS** to the **styles.scss** file in root of the **sass** folder - or copy and paste from [here](https://gist.github.com/Surfing-Chef/d829975e9411e6c121ce30ddab7e30d2), replacing the the entire content:
-```css
-/*--------------------------------------------------------------
->>> TABLE OF CONTENTS:
-----------------------------------------------------------------
-# Plugins
-
-/*--------------------------------------------------------------
-# Plugins
---------------------------------------------------------------*/
-@import "0-plugins/dir-plugins";
-@import "1-base/dir-base";
-@import "2-modules/dir-modules";
-@import "3-layouts/dir-layouts";
-```
 - Add a *'directory scss'* file to each of the folders in the **`app`** folder. File structure looks like this:
 ```console
 >app
@@ -57,4 +41,21 @@ Neat files installed to neat/
   >3-layouts
       _dir-layouts.scss
   style.scss
+```  
+
+
+- Append the following **SCSS** to the **styles.scss** file in root of the **sass** folder - or copy and paste from [here](https://gist.github.com/Surfing-Chef/d829975e9411e6c121ce30ddab7e30d2), replacing the the entire content:
+```css
+/*--------------------------------------------------------------
+>>> TABLE OF CONTENTS:
+----------------------------------------------------------------
+# Plugins
+
+/*--------------------------------------------------------------
+# Plugins
+--------------------------------------------------------------*/
+@import "0-plugins/dir-plugins";
+@import "1-base/dir-base";
+@import "2-modules/dir-modules";
+@import "3-layouts/dir-layouts";
 ```
