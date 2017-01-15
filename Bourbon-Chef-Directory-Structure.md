@@ -14,10 +14,10 @@
 |   ├───js
 |   └───sass
 |       │   style.scss
-|       │   _normalize.scss
 |       │
 |       ├───0-plugins
 |       │   │   _dir-plugins.scss
+|       │   │   _normalize.scss
 |       │   ├───base
 |       │   ├───bourbon
 |       │   └───neat
