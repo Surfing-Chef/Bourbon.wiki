@@ -37,7 +37,9 @@ Neat files installed to neat/
 # Plugins
 --------------------------------------------------------------*/
 @import "0-plugins/dir-plugins";
-
+@import "1-base/dir-base";
+@import "2-modules/dir-modules";
+@import "3-layouts/dir-layouts";
 ```
 - Add a *'directory scss'* file to each of the folders in the **`app`** folder. File structure looks like this:
 ```console
@@ -55,15 +57,4 @@ Neat files installed to neat/
   >3-layouts
       _dir-layouts.scss
   style.scss
-```
-- And add imports to the style.scss:
-```css
-/*--------------------------------------------------------------
-# Plugins
---------------------------------------------------------------*/
-@import "0-plugins/dir-plugins";
-@import "1-base/dir-base";
-@import "2-modules/dir-modules";
-@import "3-layouts/dir-layouts";
-
 ```
