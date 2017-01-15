@@ -1,4 +1,4 @@
-- Navigate into the project root folder and create a `package.json` file using the command line:
+- Navigate into the bourbon project's root folder and create a `package.json` file using the command line:
 ```console
 >npm init
 ```
