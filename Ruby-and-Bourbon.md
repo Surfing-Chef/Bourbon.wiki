@@ -21,7 +21,7 @@ Done installing documentation for rubygems-update after 38 seconds
                                  
 >gem update                                                     ## updates gems installed with Ruby
 ```
-- Next, install Sass, Bourbon, Bitters and Neat:
+- Next, install Sass, Bourbon, Bitters and Neat. Note that newer versions of Bourbon and Bitters don't match the Docs at (http://bourbon.io/)) so I install specific versions of Bourbon and Bitters that play well together until Bourbon5 is out of beta:
 ```console
 >>gem install sass
 Successfully installed sass-3.4.23
@@ -29,7 +29,7 @@ Parsing documentation for sass-3.4.23
 Done installing documentation for sass after 4 seconds
 1 gem installed
 
->gem install bourbon
+>gem install bourbon --version 4.2.7
 Fetching: thor-0.19.4.gem (100%)
 Successfully installed thor-0.19.4
 Fetching: bourbon-4.2.7.gem (100%)
@@ -41,17 +41,12 @@ Installing ri documentation for bourbon-4.2.7
 Done installing documentation for thor, bourbon after 2 seconds
 2 gems installed
 
->gem install bitters
-Fetching: bourbon-5.0.0.beta.7.gem (100%)
-Successfully installed bourbon-5.0.0.beta.7
-Fetching: bitters-1.5.0.gem (100%)
-Successfully installed bitters-1.5.0
-Parsing documentation for bourbon-5.0.0.beta.7
-Installing ri documentation for bourbon-5.0.0.beta.7
-Parsing documentation for bitters-1.5.0
-Installing ri documentation for bitters-1.5.0
-Done installing documentation for bourbon, bitters after 0 seconds
-2 gems installed
+>gem install bitters --version 1.2.0
+Fetching: bitters-1.2.0.gem (100%)
+Successfully installed bitters-1.2.0
+Parsing documentation for bitters-1.2.0
+Installing ri documentation for bitters-1.2.0
+1 gems installed
 
 >gem install neat
 Fetching: neat-1.8.0.gem (100%)
