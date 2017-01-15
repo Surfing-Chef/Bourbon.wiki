@@ -21,7 +21,7 @@ Done installing documentation for rubygems-update after 38 seconds
                                  
 >gem update                                                     ## updates gems installed with Ruby
 ```
-- Next, install Sass, Bourbon, Bitters and Neat. Note that newer versions of Bourbon and Bitters don't match the Docs at (http://bourbon.io/)) so I install specific versions of Bourbon and Bitters that play well together until Bourbon5 is out of beta:
+- Next, install Sass, Bourbon, Bitters and Neat. Note that newer versions of Bourbon and Bitters don't match the Docs at http://bourbon.io/. Specific versions of Bourbon and Bitters that play well together are installed here until Bourbon 5 is out of beta:
 ```console
 >>gem install sass
 Successfully installed sass-3.4.23
