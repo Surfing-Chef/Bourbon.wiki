@@ -17,7 +17,7 @@ Neat files installed to neat/
 >
 ```
 
-- Create a new file in the **0-plugins** directory called **_dir-plugins.scss** and import the installed plugins:
+- Create a new file in the ***0-plugins*** directory called ***_dir-plugins.scss*** and import the installed plugins:
 ```css
 @import "bourbon/bourbon";
 @import "neat/neat";
@@ -26,7 +26,7 @@ Neat files installed to neat/
 ```
 
 - Copy and paste the latest *normalize CSS* from [here](github.com/necolas/normalize.css) into a new file called ***normalize.scss***, created within the ***0-plugins*** directory.
-- Add a *'directory scss'* file to each of the folders in the **`app`** folder.  
+- Add a ***directory scss*** file to each of the folders in the ***app*** folder.  
 - File structure looks like this:
 ```console
 >app
