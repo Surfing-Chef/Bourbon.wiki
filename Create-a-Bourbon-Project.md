@@ -25,7 +25,9 @@ Neat files installed to neat/
 @import "base/base";      // bitters
 ```
 
-- Add a *'directory scss'* file to each of the folders in the **`app`** folder. File structure looks like this:
+- Copy and paste the latest *normalize CSS* from [here](github.com/necolas/normalize.css) into a new file called ***normalize.scss***, created within the ***0-plugins*** directory.
+- Add a *'directory scss'* file to each of the folders in the **`app`** folder.  
+- File structure looks like this:
 ```console
 >app
   >0-plugins
@@ -34,6 +36,7 @@ Neat files installed to neat/
       >2-bourbon
       >3-neat
       _dir-plugins.scss
+      normalize.scss
   >1-base
       _dir-base.scss
   >2-modules
