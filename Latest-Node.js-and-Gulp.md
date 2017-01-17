@@ -14,18 +14,20 @@
 >npm-check -gu                     ## shows npm packages requiring updates with interative options to update
 ```
 
-*If you've previously installed gulp globally, run `npm rm --global gulp` before following these instructions.*
+####The following is an excerpt from the Getting Started page at ***[github.com/gulpjs](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md)***:
 
-#### Install the `gulp` command
+> *If you've previously installed gulp globally, run `npm rm --global gulp` before following these instructions.*
 
-```sh
+> #### Install the `gulp` command
+
+> ```sh
 npm install --global gulp-cli
 ```
 
-#### Install `gulp` in your devDependencies
+> #### Install `gulp` in your devDependencies
 
-Run this command in your project directory:
+> Run this command in your project directory:
 
-```sh
+> ```sh
 npm install --save-dev gulp
 ```
