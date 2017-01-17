@@ -13,7 +13,19 @@
 >npm-check -g                      ## shows npm packages requiring updates
 >npm-check -gu                     ## shows npm packages requiring updates with interative options to update
 ```
-- Installing Gulp globally is required before project specific installs and package.json dependencies:
-```console
->npm install -g gulp               
-```  
+
+*If you've previously installed gulp globally, run `npm rm --global gulp` before following these instructions.*
+
+#### Install the `gulp` command
+
+```sh
+npm install --global gulp-cli
+```
+
+#### Install `gulp` in your devDependencies
+
+Run this command in your project directory:
+
+```sh
+npm install --save-dev gulp
+```
